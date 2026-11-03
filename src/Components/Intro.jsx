@@ -17,7 +17,7 @@ function Intro() {
                     Omkar Hundre 👋
                   </h1>
                   <h2 className="font-calistoga text-gray-900 text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl mt-1 sm:mt-2 leading-relaxed">
-                    Full Stack Software Engineer
+                    Software Engineer | Backend Engineering & System Design
                   </h2>
                 </div>
 
@@ -43,10 +43,9 @@ function Intro() {
             {/* About */}
             <div className="">
               <p className="mt-3 text-gray-700 text-sm sm:text-base leading-relaxed max-w-3xl mx-auto sm:mx-0">
-                I build and ship web apps — <span className="font-semibold text-blue-600">frontend to deployment</span>. I run a small agency where I've delivered 6 production apps for clients, handling everything from <span className="font-semibold text-blue-600">React & Next.js</span> code to setting up <span className="font-semibold text-blue-600">VPS, Nginx & PM2</span> myself. Before that, I built industrial software and a learning platform as a freelancer.
+                I build software from <span className="font-semibold text-blue-600">backend to deployment</span>. Over the past few years, I've worked on 9 production products for 8 clients, including AI automation, industrial ERP systems, and web applications. I enjoy working with <span className="font-semibold text-blue-600">Python, Node.js, databases, and cloud infrastructure</span>, and handling everything from writing code to getting applications live.
               </p>
             </div>
-
             {/* Resume Link */}
             <div className=" sm:text-left">
               <div className="inline-flex items-end gap-1 mt-4 text-blue-600 group cursor-pointer">
@@ -55,7 +54,7 @@ function Intro() {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="font-calistoga font-[100] underline transition-colors duration-300 group-hover:text-blue-700 text-sm sm:text-base truncate"
-                    href="https://drive.google.com/file/d/1bKsQUfKJ9jELivwmI5pxNbgued82NvGz/view?usp=sharing"
+                    href="https://drive.google.com/file/d/13So1LKw6B_Mxg6qtqfirU04DkuoqyyDt/view?usp=sharing"
                   >
                     Check out my Resume
                   </a>

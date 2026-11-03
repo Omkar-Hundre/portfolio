@@ -1,5 +1,5 @@
-// ED Cell Logo - placeholder for now
-// import EDCellLogo from "../assets/clubs/ed-cell-logo.png";
+import ECellLogo from "../assets/clubs/E-Cell.png";
+import InnovationHubLogo from "../assets/clubs/innovation-hub-logo.png";
 
 const CLUBS = [
   {
@@ -7,8 +7,8 @@ const CLUBS = [
     name: "ED Cell",
     title: "Web Developer & Digital Transformation Lead",
     organization: "Entrepreneurship Development Cell",
-    logoUrl: "https://via.placeholder.com/48x48/4F46E5/FFFFFF?text=ED", // Placeholder - you can add actual logo later
-    href: "https://edcell-university.edu", // Placeholder URL
+    logoUrl: ECellLogo,
+    href: "https://edcell-university.edu",
     start: "2023",
     end: "Present",
     description: "Built the official website for the Entrepreneurship Development Cell, contributing to digital transformation and student engagement initiatives. Led the technical implementation of digital platforms to enhance student participation and streamline organizational processes.",
@@ -26,8 +26,8 @@ const CLUBS = [
     name: "Innovation Hub",
     title: "Active Member & Technology Contributor",
     organization: "University Innovation Hub",
-    logoUrl: "https://via.placeholder.com/48x48/059669/FFFFFF?text=IH", // Placeholder
-    href: "https://innovation-hub-university.edu", // Placeholder URL
+    logoUrl: InnovationHubLogo,
+    href: "https://innovation-hub-university.edu",
     start: "2022",
     end: "Present",
     description: "Active member contributing to innovative projects and technological advancements within the university's innovation ecosystem. Participated in hackathons, tech workshops, and collaborative projects that drive innovation and technological growth.",

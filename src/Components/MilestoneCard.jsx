@@ -34,16 +34,19 @@ const MilestoneCard = ({
     >
       <CardHeader className="pb-3">
         <div className="flex items-center gap-3">
-          <Avatar className="w-12 h-12 border">
-            <AvatarImage
-              src={logoUrl}
-              alt={altText}
-              className="object-cover   "
-            />
-            <AvatarFallback className="text-sm font-medium">
-              {altText[0]}
-            </AvatarFallback>
-          </Avatar>
+          <div className="w-12 h-12 rounded-lg border border-gray-200 bg-white p-1 flex items-center justify-center flex-shrink-0 overflow-hidden shadow-xs">
+            {logoUrl ? (
+              <img
+                src={logoUrl}
+                alt={altText}
+                className="max-w-full max-h-full object-contain"
+              />
+            ) : (
+              <div className="text-sm font-medium text-gray-500">
+                {altText?.[0]}
+              </div>
+            )}
+          </div>
           <div className="flex-1 min-w-0">
             <div className="flex items-center justify-between gap-x-2">
               <div className="flex items-center gap-2 min-w-0 flex-1">

@@ -143,8 +143,8 @@ export function ProjectCard({
                 <Badge className="flex gap-2 px-2 py-1 text-[10px] rounded-sm">
                   {/* Render icon component if available, else fallback */}
                   {Icons[link.icon]
-                    ? React.createElement(Icons[link.icon], { size: 14 })
-                    : <LinkIcon size={12} />}
+                    ? React.createElement(Icons[link.icon], { className: "size-3 inline-block", size: 12 })
+                    : <LinkIcon size={12} className="size-3 inline-block" />}
                   {link.type}
                 </Badge>
               </a>
