@@ -43,7 +43,7 @@ function Intro() {
             {/* About */}
             <div className="">
               <p className="mt-3 text-gray-700 text-sm sm:text-base leading-relaxed max-w-3xl mx-auto sm:mx-0">
-                I build software from <span className="font-semibold text-blue-600">backend to deployment</span>. Over the past few years, I've worked on 9 production products for 8 clients, including AI automation, industrial ERP systems, and web applications. I enjoy working with <span className="font-semibold text-blue-600">Python, Node.js, databases, and cloud infrastructure</span>, and handling everything from writing code to getting applications live.
+                I build software from <span className="font-semibold text-blue-600">backend to deployment</span>. Over the past few years, I've worked on 12 production software products for 7 corporate clients, including AI automation, industrial ERP systems, and web applications. I enjoy working with <span className="font-semibold text-blue-600">Python, Node.js, databases, and cloud infrastructure</span>, and handling everything from writing code to getting applications live.
               </p>
             </div>
             {/* Resume Link */}

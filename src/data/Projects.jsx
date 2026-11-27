@@ -1,4 +1,4 @@
-
+import NemoBanner from "../assets/project-demo/Nemo/nemo.svg";
 import Cosem1 from "../assets/project-demo/Cosem/1.png";
 import Cosem2 from "../assets/project-demo/Cosem/2.png";
 import Cosem3 from "../assets/project-demo/Cosem/3.png";
@@ -8,92 +8,74 @@ import Cosem6 from "../assets/project-demo/Cosem/6.png";
 import Cosem7 from "../assets/project-demo/Cosem/7.png";
 import Cosem8 from "../assets/project-demo/Cosem/8.png";
 
-import OLAI1 from "../assets/project-demo/OLAI/1.jpg";
-
 const ALL_PROJECTS = [
   {
-    id: "olai",
-    title: "OLAI — Visual AI Workflow & Agent Execution Engine",
+    id: "nemo",
+    title: "Nemo — Developer & DevOps Assistant",
     screenshots: [],
-    image: [OLAI1],
-    video: "https://youtu.be/wNOn777NxqQ",
-
+    image: [NemoBanner],
     description:
-      "A visual, node-based AI workflow platform for building asynchronous automation pipelines and multi-step agent workflows.",
-
+      "Cross-platform engineering CLI distributed via npm as nemo-devops. Features automated Python runtime isolation, AST codebase analysis, AWS/Supabase inspection, and asynchronous HTTP load testing.",
     technologies: [
       "python",
-      "fastapi",
-      "typescript",
-      "react",
       "nodejs",
-      "tailwind",
-      "playwright",
+      "aws",
+      "supabase",
+      "postgres",
+      "sqlite",
+      "docker",
     ],
-
-    liveUrl: "https://olai-orchestration.netlify.app",
-
+    liveUrl: "https://www.npmjs.com/package/nemo-devops",
     links: [
       {
-        type: "Live App",
-        icon: "external",
-        href: "https://olai-orchestration.netlify.app",
+        type: "npm",
+        icon: "npm",
+        href: "https://www.npmjs.com/package/nemo-devops",
       },
       {
         type: "Github",
         icon: "github",
-        href: "https://github.com/Omkar-Hundre/Olai.git",
-      },
-      {
-        type: "Watch Video",
-        icon: "youtube",
-        href: "https://youtu.be/wNOn777NxqQ",
+        href: "https://github.com/Omkar-Hundre/Nemo",
       },
     ],
-
     details: {
       overview:
-        "OLAI is a visual AI workflow and agent execution platform that allows users to build multi-step automation pipelines using interconnected nodes. It combines a React-based workflow builder with backend execution environments for running automation scripts and coordinating AI workflows.",
-
+        "Nemo is a cross-platform engineering and DevOps CLI distributed on npm as nemo-devops. It automatically detects Python runtimes, creates isolated virtual environments, and performs deep AST-based codebase analysis. Integrates cloud discovery, multi-database diagnostics, and asynchronous HTTP load testing with p50/p99 latency analysis.",
       techStack: [
         {
-          category: "Frontend",
-          items: "React, TypeScript, Tailwind CSS, ShadCN, GSAP",
+          category: "Core CLI",
+          items: "Python, Node.js (npm bootstrap wrapper)",
         },
         {
-          category: "Backend",
-          items: "Python, FastAPI, Node.js",
+          category: "Cloud & Databases",
+          items: "AWS (RDS, S3), Supabase, PostgreSQL, SQLite, MySQL",
         },
         {
-          category: "Automation",
-          items: "Playwright, AI Agents, Asynchronous Workflows",
+          category: "Testing & Diagnostics",
+          items:
+            "PyTest AST generation, Asynchronous HTTP load testing (p50/p99 latency), Process monitoring",
         },
       ],
-
       sections: [
         {
-          title: "Visual Workflow Builder",
+          title: "Architecture & Bootstrap",
           bullets: [
-            "Architected a node-based visual DAG workflow builder.",
-            "Enabled users to compose multi-step automation pipelines.",
-            "Implemented interactive workflow construction using React and TypeScript.",
+            "Built a Python CLI with a Node.js npm bootstrap that automatically detects Python runtimes and creates isolated environments.",
+            "Implemented recursive project discovery and AST-based codebase analysis across multi-module projects.",
           ],
         },
         {
-          title: "Execution Engine",
+          title: "Cloud & Database Diagnostics",
           bullets: [
-            "Built sandboxed Python and Node.js execution environments.",
-            "Implemented schema validation and error-handling mechanisms.",
-            "Supported asynchronous execution of automation workflows.",
-            "Achieved execution latency below 100ms.",
+            "Integrated AWS RDS/S3 discovery and Supabase schema inspection.",
+            "PostgreSQL, SQLite, and MySQL diagnostics, read-only SQL execution, and ORM schema-drift detection.",
           ],
         },
         {
-          title: "AI Automation",
+          title: "Testing & Crash Diagnostics",
           bullets: [
-            "Integrated multi-step AI tool-calling workflows.",
-            "Designed a modular architecture for connecting different automation nodes.",
-            "Built automated PyTest routines for validating node execution and error handling.",
+            "Developed process monitoring and crash diagnostics for running services.",
+            "Implemented AST-based PyTest generation and asynchronous HTTP load testing with p50/p99 latency analysis.",
           ],
         },
       ],
@@ -102,10 +84,8 @@ const ALL_PROJECTS = [
 
   {
     id: "cosem",
-    title: "COSEM — Industrial Quotation & ERP Engine",
-
+    title: "COSEM — Industrial Quotation & Data ERP Engine",
     screenshots: [],
-
     image: [
       Cosem1,
       Cosem2,
@@ -116,72 +96,69 @@ const ALL_PROJECTS = [
       Cosem7,
       Cosem8,
     ],
-
     description:
-      "An offline-first industrial quotation and ERP platform that reduced quotation processing time from 7 days to under 5 minutes. Deployed across 5 manufacturing companies, processing 100+ production orders.",
-
+      "Offline-first industrial ERP reducing quotation turnaround from 7 days to under 5 minutes. Built with Tauri v2, Rust, React 19, and Supabase. Deployed across 5 manufacturing companies, processing 100+ production orders.",
     technologies: [
-      "python",
-      "electron",
+      "tauri",
+      "rust",
       "react",
-      "postgresql",
-      "sqlite",
+      "typescript",
+      "supabase",
+      "postgres",
       "javascript",
     ],
-
-    liveUrl: "https://youtu.be/iWkT6TT8JnM",
-
+    liveUrl: "https://melodic-longma-6560b6.netlify.app/",
     links: [
       {
-        type: "Watch Demo",
-        href: "https://youtu.be/iWkT6TT8JnM",
+        type: "Live App",
+        href: "https://melodic-longma-6560b6.netlify.app/",
+        icon: "globe",
+      },
+      {
+        type: "Watch Video",
+        href: "https://youtu.be/17XfqhVapVE",
         icon: "youtube",
       },
     ],
-
     details: {
       overview:
-        "COSEM is an industrial quotation and data management platform designed for manufacturing workflows. It uses a dual architecture: an offline-first desktop application for factory operators and a centralized web portal for management. The system handles complex nested assemblies, dynamic pricing and quotation generation.",
-
+        "COSEM is an offline-first industrial quotation and data ERP platform designed for complex manufacturing workflows. It combines a high-performance Windows desktop application built with Tauri v2 and Rust for factory floor operations with a separate React 19 and TypeScript admin portal backed by Supabase PostgreSQL.",
       techStack: [
         {
           category: "Desktop Application",
-          items: "Electron, JavaScript, HTML5, Tailwind CSS",
+          items: "Tauri v2, Rust, JavaScript",
         },
         {
-          category: "Web Portal",
-          items: "React, TypeScript",
+          category: "Web Admin Portal",
+          items: "React 19, TypeScript, Tailwind CSS",
         },
         {
           category: "Database & Backend",
-          items: "PostgreSQL, SQLite, Supabase",
+          items: "Supabase, PostgreSQL, Local JSON Storage",
         },
       ],
-
       sections: [
         {
           title: "Calculation Engine",
           bullets: [
-            "Implemented recursive calculations for multi-level nested assemblies.",
-            "Developed dynamic pricing and material weight calculation logic.",
-            "Built configurable formulas for complex manufacturing quotations.",
+            "Engineered a formula-driven costing engine for nested assemblies, BOM calculations, material weights, machining costs, and dynamic commercial pricing.",
+            "Reduced quotation turnaround time from 7 days to under 5 minutes.",
+            "Deployed across 5 manufacturing companies, processing 100+ production orders.",
           ],
         },
         {
-          title: "Offline-First Architecture",
+          title: "Offline-First Synchronization",
           bullets: [
-            "Designed a desktop application capable of operating without an internet connection.",
-            "Implemented local SQLite snapshots and background data synchronization.",
-            "Maintained data consistency between local and centralized systems.",
+            "Implemented offline data storage with local JSON files and localStorage.",
+            "Queued background synchronization with Supabase Realtime updates and timestamp-based conflict resolution.",
+            "Ensured uninterrupted offline factory operations without requiring continuous internet connectivity.",
           ],
         },
         {
-          title: "Business Operations",
+          title: "Business & Production Operations",
           bullets: [
-            "Automated quotation and order acceptance document generation.",
-            "Implemented role-based access control for different user levels.",
-            "Added audit tracking for pricing modifications and operational activities.",
-            "Reduced quotation processing time from 7 days to under 5 minutes.",
+            "Automated quotation, BOM breakdown, and order acceptance document generation.",
+            "Implemented role-based access control and audit tracking for pricing modifications and operational activities.",
           ],
         },
       ],

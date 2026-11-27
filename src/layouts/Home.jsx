@@ -6,6 +6,7 @@ import { DSAStats } from '../Components/DSA'
 import {AppNavbar} from '../Components/Navbar'
 import Contact from '../Components/Contact'
 import { Experience } from '../Components/Experience'
+import { Education } from '../Components/Education'
 import { Clubs } from '../Components/Clubs'
 import { Achievements } from '../Components/Achievements'
 import { Creative } from '../Components/Creative'
@@ -18,6 +19,7 @@ function Home() {
       <Experience />
       <Skills />
       <Projects />
+      <Education />
       <Clubs />
       <Achievements />
       <Creative />

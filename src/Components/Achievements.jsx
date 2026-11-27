@@ -279,7 +279,23 @@ const AchievementCard = ({ achievement, onImageClick }) => {
             </span>
           )}
 
-          {achievement.href && achievement.href !== "#" && (
+          {achievement.additionalLinks && achievement.additionalLinks.length > 0 ? (
+            <div className="flex items-center gap-2 ml-auto">
+              {achievement.additionalLinks.map((link, idx) => (
+                <a
+                  key={idx}
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xs text-blue-600 hover:text-blue-800 font-medium inline-flex items-center gap-0.5"
+                  onClick={(e) => e.stopPropagation()}
+                >
+                  <span>{link.name}</span>
+                  <ExternalLink className="size-3" />
+                </a>
+              ))}
+            </div>
+          ) : achievement.href && achievement.href !== "#" ? (
             <a
               href={achievement.href}
               target="_blank"
@@ -290,7 +306,7 @@ const AchievementCard = ({ achievement, onImageClick }) => {
               <span>View</span>
               <ExternalLink className="size-3" />
             </a>
-          )}
+          ) : null}
         </div>
       </div>
     </div>

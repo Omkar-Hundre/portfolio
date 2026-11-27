@@ -11,14 +11,14 @@ const ExperienceCard = ({ item, defaultExpanded = false }) => {
 
   const highlightDescription = (text) => {
     return text.replace(
-      /(9 production products|8 corporate clients|99\.9% uptime|AI Automation, Manufacturing ERP, and EdTech|hyperlocal delivery platform)/gi,
+      /(12 production software products|12 production products|7 corporate clients|COSEM|ThinkSoul LMS|8,000–9,000 users|DoorTaq Riders app|Admin CRM)/gi,
       '<span class="font-semibold text-blue-600">$1</span>'
     );
   };
 
   const highlightFacts = (text) => {
     return text.replace(
-      /(9 production software products|8 corporate clients|COSEM|ThinkSoul LMS|7 days to 5 minutes|under 10 minutes|99\.9% uptime|Ubuntu VPS|Nginx reverse proxy|PM2|AWS S3\/SES|React|Next\.js|Electron|Supabase|Node\.js|Express|PostgreSQL|Redis|WebSockets|REST APIs|Postman|FastAPI|Python|Docker|WhatsApp workflows|35%|40%|100\+ production orders|5 manufacturing companies)/g,
+      /(12 production software products|7 corporate clients|COSEM|ThinkSoul LMS|7 days to under 5 minutes|7 days to 5 minutes|Next\.js|Supabase|PostgreSQL|AWS S3|Ubuntu VPS infrastructure|Ubuntu VPS|Nginx reverse proxy|Nginx|PM2|8,000–9,000 users|DoorTaq Riders app|Admin CRM|Node\.js and Express\.js|Node\.js|Express\.js|Kafka|Redis|WhatsApp workflows|WebSockets|REST APIs)/g,
       '<span class="font-semibold text-blue-600">$1</span>'
     );
   };
@@ -58,15 +58,21 @@ const ExperienceCard = ({ item, defaultExpanded = false }) => {
               />
             </div>
             <div className="text-right whitespace-nowrap flex-shrink-0">
-              <div className="text-sm text-gray-600">{item.start} - {item.end}</div>
+              <div className="text-sm text-gray-600">
+                {item.start} - {item.end}
+              </div>
               {item.duration && (
-                <div className="text-xs text-gray-500 font-medium">{item.duration}</div>
+                <div className="text-xs text-gray-500 font-medium">
+                  {item.duration}
+                </div>
               )}
             </div>
           </div>
           <div className="text-sm mt-0.5">
             <span className="font-semibold text-gray-900">{item.company}</span>
-            {item.location && <span className="text-gray-600"> • {item.location}</span>}
+            {item.location && (
+              <span className="text-gray-600"> • {item.location}</span>
+            )}
           </div>
         </div>
       </div>
