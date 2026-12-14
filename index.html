@@ -48,6 +48,15 @@
   <!-- Font Optimization -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="preload"
+    as="style"
+    href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+    rel="stylesheet"
+  />
 
   <!-- Person Structured Data -->
   <script type="application/ld+json">
@@ -96,14 +105,19 @@
       ]
     }
     </script>
-  <script type="module" crossorigin src="/assets/main-D9qtagWz.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/main-CobBjw1U.css">
+  <script type="module" crossorigin src="/assets/main-CliFrxgB.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/motion-vendor-CwWejmB6.js">
+  <link rel="modulepreload" crossorigin href="/assets/react-vendor-C7c-rSqN.js">
+  <link rel="modulepreload" crossorigin href="/assets/scroll-vendor-DMoIBLdf.js">
+  <link rel="modulepreload" crossorigin href="/assets/icons-vendor-VoCLEpqm.js">
+  <link rel="stylesheet" crossorigin href="/assets/main-D7IerJvo.css">
 </head>
 
 <body>
   <div id="root">
 
-    <!-- Semantic SEO Content / Fallback -->
+    <!-- Semantic SEO Content / Fallback (hidden when CSS loads, visible if CSS fails) -->
+    <div class="seo-fallback">
     <header>
       <h1>Omkar Hundre - Software Engineer</h1>
 
@@ -423,6 +437,7 @@
       </section>
 
     </main>
+    </div>
 
   </div>
 
